@@ -19,8 +19,3 @@ My work spans browser-based applications, data structures, developer tooling, an
 ## Engineering Interests
 
 TypeScript · JavaScript · Rust · WebAssembly · Browser Architecture · Data Structures · Performance Engineering · Storage Systems
-
-## Elsewhere
-
-- [Journal](https://abids-journal.pages.dev/)
-- [LinkedIn](https://www.linkedin.com/in/abith-works/)
