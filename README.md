@@ -9,13 +9,17 @@ My work spans browser-based applications, data structures, developer tooling, an
 
 ## Projects
 
-- [Vehicle Signal Workbench](https://github.com/weluvabid/vehicle-signal-workbench) — Browser-based workbench for large vehicle recordings, worker-based data processing, and synchronized signal analysis.
-- [ArrayForge](https://github.com/weluvabid/arrayforge) — Persistent collection data structures with a focus on implementation trade-offs and reproducible performance benchmarks.
-- [Columnar](https://github.com/weluvabid/columnar) — Column-oriented data processing and storage experiments.
-- [QueryX](https://github.com/weluvabid/queryx) — A lightweight query-string parser and serializer focused on predictable behaviour and performance.
-- [Tiny-LSM](https://github.com/weluvabid/tiny-lsm) — An exploration of log-structured storage engine design.
-- [Frontend Atlas](https://github.com/weluvabid/frontend-atlas) — A structured knowledge base for frontend engineering.
+- [DocuFlow](https://github.com/weluvabid/docuflow) — High-performance PDF viewer for very large documents, with virtualized rendering, segmented scrolling, and bounded resource management.
+- [Vehicle Signal Workbench](https://github.com/weluvabid/vehicle-signal-workbench) — Browser-based vehicle recording analysis with worker-based ingestion, large datasets, and synchronized signal visualization.
+- [Pixelflow](https://github.com/weluvabid/pixelflow) — Canvas-based image collection rendering with worker-driven data access, bounded image decoding, and accessible content.
+- [Discover](https://github.com/weluvabid/discover) — Discovery application with live data, search, personalized recommendations, and explainable ranking.
+- [StructAura](https://github.com/weluvabid/structaura) — Deterministic JavaScript and TypeScript AST fingerprinting using Rust, Tree-sitter, WebAssembly, and Merkle hashing.
+- [AlgoKit](https://github.com/weluvabid/algokit) — TypeScript algorithms and data structures with performance-focused and instrumented execution builds.
 
 ## Engineering Interests
 
 TypeScript · JavaScript · Rust · WebAssembly · Browser Architecture · Data Structures · Performance Engineering · Storage Systems
+
+## Resume
+
+[View Resume (PDF)](https://abids-journal.pages.dev/resume.pdf)
